@@ -1,0 +1,4 @@
+Checking services ports...
+- Node.js Backend (Port 5000): ACTIVE (Open)
+- Flask ML API (Port 5001): ACTIVE (Open)
+- React Frontend (Port 3050): ACTIVE (Open)
